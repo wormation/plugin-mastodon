@@ -1,0 +1,27 @@
+name: Check Wormation plugin
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  # Pull requests only need to read the repository to build and test.
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      # The shared action runs build.sh and check.py, then verifies the bundle.
+      - id: build
+        uses: wormation/plugin-release-action@f5f650c7a234800c7486df34ac1c2747f0d1faff
+        with:
+          working-directory: .
+          language: auto
+      # smoke.json pins this component. Regenerate it from this bundle before tagging.
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: mastodon-candidate
+          path: ${{ steps.build.outputs.bundle-path }}
+          if-no-files-found: error

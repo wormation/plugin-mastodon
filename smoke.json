@@ -1,0 +1,70 @@
+{
+  "format": 1,
+  "variables": {},
+  "flows": [
+    {
+      "key": "403d105e-011a-4054-a68c-a205338c6529",
+      "name": "Mastodon · Read account statuses",
+      "credentials": [
+        {
+          "type": "plugin:944fbed113ee50710ad5e6f220ae342d713c50815e76f42e4707553c6cc46683",
+          "name": "Mastodon read account"
+        }
+      ],
+      "settings": {
+        "tags": [
+          "node-smoke-test"
+        ]
+      },
+      "definition": {
+        "nodes": [
+          {
+            "id": "start",
+            "type": "trigger.start",
+            "position": {
+              "x": 0,
+              "y": 0
+            },
+            "config": {}
+          },
+          {
+            "id": "lookup",
+            "type": "tenantpkg.mastodon.mastodon.read@0.1.0:5f4a2634e6e6ea9b4e296458bba63a82b6163c8bc15b3d374c5845394dbd6c2b",
+            "position": {
+              "x": 260,
+              "y": 0
+            },
+            "config": {
+              "operation": "lookupAccount",
+              "account": "alice@example.org",
+              "credential": "rustmation:credential:0"
+            }
+          },
+          {
+            "id": "page",
+            "type": "tenantpkg.mastodon.mastodon.read@0.1.0:5f4a2634e6e6ea9b4e296458bba63a82b6163c8bc15b3d374c5845394dbd6c2b",
+            "position": {
+              "x": 520,
+              "y": 0
+            },
+            "config": {
+              "operation": "listStatuses",
+              "accountId": "{{ $json.id }}",
+              "credential": "rustmation:credential:0"
+            }
+          }
+        ],
+        "edges": [
+          {
+            "from": "start",
+            "to": "lookup"
+          },
+          {
+            "from": "lookup",
+            "to": "page"
+          }
+        ]
+      }
+    }
+  ]
+}

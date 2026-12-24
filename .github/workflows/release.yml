@@ -1,0 +1,11 @@
+name: Release Wormation plugin
+on:
+  push:
+    # The release workflow checks that the tag matches v<version> in manifest.toml.
+    tags: ['v*']
+permissions:
+  # Allow the reusable workflow to publish the package as a GitHub release.
+  contents: write
+jobs:
+  release:
+    uses: wormation/plugin-release-action/.github/workflows/release.yml@f5f650c7a234800c7486df34ac1c2747f0d1faff

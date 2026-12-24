@@ -1,0 +1,8 @@
+megalodon-rs, Copyright (c) 2022 Akira Fukushima and contributors
+https://github.com/h3poteto/megalodon-rs
+Crates.io megalodon 1.3.0, revision 2c3f942185eb6b07e4e8ffacd6cfbc13ab913922
+Apache License 2.0 (see LICENSE.txt).
+
+Modified for Wormation: extract Mastodon wire models and request options,
+expose account/status IDs, bind visibility to the Mastodon enum, and omit native transports, conversions,
+OAuth, clocks and streaming. Reproduce with python3 tools/models.py.

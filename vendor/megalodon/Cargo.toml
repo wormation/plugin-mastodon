@@ -1,0 +1,12 @@
+[package]
+name = "megalodon"
+version = "1.3.0"
+edition = "2021"
+publish = false
+license-file = "LICENSE.txt"
+repository = "https://github.com/h3poteto/megalodon-rs"
+description = "Wormation's model-only build of megalodon 1.3.0"
+
+[dependencies]
+chrono = { version = "0.4", default-features = false, features = ["serde", "alloc"] }
+serde = { version = "1", features = ["derive"] }

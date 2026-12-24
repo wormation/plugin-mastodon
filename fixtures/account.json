@@ -1,0 +1,21 @@
+{
+  "id": "9007199254740993",
+  "username": "alice",
+  "acct": "alice@example.org",
+  "display_name": "Alice",
+  "locked": false,
+  "bot": false,
+  "created_at": "2022-01-01T00:00:00.000Z",
+  "followers_count": 8,
+  "following_count": 1,
+  "statuses_count": 9,
+  "note": "<p>Hello</p>",
+  "url": "https://example.org/@alice",
+  "avatar": "https://example.org/a.png",
+  "avatar_static": "https://example.org/a.png",
+  "header": "https://example.org/b.png",
+  "header_static": "https://example.org/b.png",
+  "emojis": [],
+  "fields": [],
+  "future_field": true
+}

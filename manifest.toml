@@ -1,0 +1,31 @@
+id = "mastodon"
+version = "0.1.0"
+protocol = "0.3.0"
+kinds = ["mastodon.read", "mastodon.publish"]
+hosts = []
+hosts_from_credentials = true
+icon = "globe"
+
+[execution."mastodon.read"]
+automatic_retry = true
+requires = ["expressions", "batch", "http"]
+
+[execution."mastodon.publish"]
+automatic_retry = false
+requires = ["expressions", "batch", "http"]
+
+[[credential_types]]
+id = "account"
+label = "Mastodon account"
+expose = true
+service_url = { label = "Instance URL", placeholder = "https://social.example.org", path = false }
+test_path = "/api/v1/accounts/verify_credentials"
+fields = [
+  { name = "token", label = "User access token", secret = true, description = "Use read:accounts to test and look up accounts, read:statuses to read posts, and write:statuses to publish." }
+]
+auth = { kind = "bearer", token = "token" }
+
+[[credential_bindings]]
+type = "account"
+kinds = ["mastodon.read", "mastodon.publish"]
+required = true

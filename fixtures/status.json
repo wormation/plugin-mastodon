@@ -1,0 +1,20 @@
+{
+  "id": "112233445566778899",
+  "uri": "https://example.org/users/alice/statuses/112233445566778899",
+  "url": "https://example.org/@alice/112233445566778899",
+  "created_at": "2026-03-08T11:22:33.000Z",
+  "in_reply_to_id": null,
+  "reblog": null,
+  "content": "<p>Good morning 🌍</p>",
+  "sensitive": false,
+  "spoiler_text": "",
+  "visibility": "private",
+  "replies_count": 1,
+  "reblogs_count": 0,
+  "favourites_count": 2,
+  "emojis": [],
+  "tags": [],
+  "mentions": [],
+  "media_attachments": [],
+  "future_field": {"numbers": [1, 2]}
+}
