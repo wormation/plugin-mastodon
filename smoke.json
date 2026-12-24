@@ -7,7 +7,7 @@
       "name": "Mastodon · Read account statuses",
       "credentials": [
         {
-          "type": "plugin:944fbed113ee50710ad5e6f220ae342d713c50815e76f42e4707553c6cc46683",
+          "type": "plugin:de5deb06106b6456ac6911c93920d47765e872455cf13530b924358acb5016e2",
           "name": "Mastodon read account"
         }
       ],
@@ -29,7 +29,7 @@
           },
           {
             "id": "lookup",
-            "type": "tenantpkg.mastodon.mastodon.read@0.1.0:5f4a2634e6e6ea9b4e296458bba63a82b6163c8bc15b3d374c5845394dbd6c2b",
+            "type": "tenantpkg.mastodon.mastodon.read@0.1.0:2e74755798dbd03d3bcad247fbeb37924b83e8c7e747f811f91b120aaadd7281",
             "position": {
               "x": 260,
               "y": 0
@@ -42,7 +42,7 @@
           },
           {
             "id": "page",
-            "type": "tenantpkg.mastodon.mastodon.read@0.1.0:5f4a2634e6e6ea9b4e296458bba63a82b6163c8bc15b3d374c5845394dbd6c2b",
+            "type": "tenantpkg.mastodon.mastodon.read@0.1.0:2e74755798dbd03d3bcad247fbeb37924b83e8c7e747f811f91b120aaadd7281",
             "position": {
               "x": 520,
               "y": 0
